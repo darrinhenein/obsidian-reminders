@@ -1,10 +1,10 @@
 {
 	"id": "obsidian-reminder-plugin",
-	"name": "Reminder",
-	"version": "1.1.21",
+	"name": "Reminders",
+	"version": "1.0",
 	"minAppVersion": "1.0.3",
-	"description": "Reminder plugin for Obsidian. This plugin adds feature to manage TODOs with reminder.",
-	"author": "uphy",
-	"authorUrl": "https://obsidian.md/about",
+	"description": "Reminders plugin for Obsidian. This plugin adds feature to manage TODOs with reminder.",
+	"author": "darrinhenein",
+	"authorUrl": "https://darrinhenein.com",
 	"isDesktopOnly": false
 }
